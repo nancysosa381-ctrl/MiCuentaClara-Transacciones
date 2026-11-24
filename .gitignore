@@ -1,0 +1,11 @@
+# Archivos generados por Maven
+target/
+
+# Base de datos local (se crea sola al ejecutar)
+data/
+*.db
+
+# Archivos del editor
+.idea/
+.vscode/
+*.iml
