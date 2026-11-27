@@ -3,4 +3,4 @@ Aprendiz: Nancy Sosa
 Proyecto: Mi Cuenta Clara - Módulo de Transacciones
 
 Enlace del repositorio (GitHub):
-https://github.com/nancymireyasosa-create/MiCuentaClara-Transacciones
+https://github.com/nancysosa381-ctrl/MiCuentaClara-Transacciones
